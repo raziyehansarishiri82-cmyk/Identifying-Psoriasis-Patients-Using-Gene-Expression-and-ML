@@ -1,6 +1,7 @@
 Hello dear. This material consists of translated excerpts from the article. Please read the article itself for more information. Thanks, Raziyeh
 # Identifying-Psoriasis-Patients-Using-Gene-Expression-and-ML
 Identifying Psoriasis Patients Using Gene Expression Profiles and Machine Learning Algorithms
+Razieh Ansari Shiri1, Fatemeh Zareh Mehrjardi*2, Mohsen Sardari Zarchi3
 1. M.Sc. Student in Artificial Intelligence and Robotics, Meybod University
 2*. Assistant Professor, Department of Computer Engineering, Meybod University
 3. Associate Professor, Department of Computer Engineering, Meybod University
